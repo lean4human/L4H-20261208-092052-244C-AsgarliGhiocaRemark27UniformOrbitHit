@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Finite base fields, degree two, characteristic dividing d, constant families and persistently preperiodic marked sections are included. Each time in the common-hit set is strictly positive even when a start equals the target.",
+      "clause": "field-and-parameters",
+      "conclusion": "The proposed implication concludes that infinitely many parameters in K admit two strictly positive, independently chosen times reaching beta in the same specialized map.",
+      "definitions": "K is the fixed algebraic closure of L. Polynomial coefficients and marked sections in L[z] are evaluated in K via the algebra map. Superscripts denote composition iterates.",
+      "dependencies": "Equation (2.3.1), condition (2), and the definition of the common parameter set appear in §2.3. Section 1.1 supplies the iterate conventions. Lean uses Mathlib polynomial evaluation, algebraic closure, compositional iteration and Set.Infinite.",
+      "hypotheses": "L has prime characteristic p, d is at least two, and the family is monic with vanishing degree-(d−1) coefficient. One fixed section reaches beta in one fixed positive time across K.",
+      "nonvacuity": "Over the algebraic closure of the field with three elements, the quartic x^4+1+lambda*(x^2+x) sends 0 to 1 uniformly in one step and fixes −1 at every parameter. The uniform-hit hypothesis thus holds in a nonconstant normal-form family.",
+      "quantifiers": "The field and prime characteristic are universally quantified. Each geometric parameter belongs to AlgebraicClosure L.",
+      "scope_and_credit": "The target formalizes the sufficiency expectation for condition (2). The numbered Conjecture 2.6 concerns necessary alternatives. The condition (4) expectation in Remark 2.7 has its own hypotheses, including absence of persistent preperiodicity. Shamil Asgarli and Dragos Ghioca state this expectation in arXiv:2508.06279v1 (8 August 2025), arXiv:2508.06279v2 (1 April 2026), and the version of record (Mathematische Zeitschrift 313, article 29, online 19 May 2026, DOI 10.1007/s00209-026-04043-2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Finite base fields, degree two, characteristic dividing d, constant families and persistently preperiodic marked sections are included. Each time in the common-hit set is strictly positive even when a start equals the target.",
+      "clause": "normal-form",
+      "conclusion": "The proposed implication concludes that infinitely many parameters in K admit two strictly positive, independently chosen times reaching beta in the same specialized map.",
+      "definitions": "K is the fixed algebraic closure of L. Polynomial coefficients and marked sections in L[z] are evaluated in K via the algebra map. Superscripts denote composition iterates.",
+      "dependencies": "Equation (2.3.1), condition (2), and the definition of the common parameter set appear in §2.3. Section 1.1 supplies the iterate conventions. Lean uses Mathlib polynomial evaluation, algebraic closure, compositional iteration and Set.Infinite.",
+      "hypotheses": "L has prime characteristic p, d is at least two, and the family is monic with vanishing degree-(d−1) coefficient. One fixed section reaches beta in one fixed positive time across K.",
+      "nonvacuity": "Over the algebraic closure of the field with three elements, the quartic x^4+1+lambda*(x^2+x) sends 0 to 1 uniformly in one step and fixes −1 at every parameter. The uniform-hit hypothesis thus holds in a nonconstant normal-form family.",
+      "quantifiers": "Each degree d at least two is allowed. Fin (d - 1) enumerates indices from zero through d−2.",
+      "scope_and_credit": "The target formalizes the sufficiency expectation for condition (2). The numbered Conjecture 2.6 concerns necessary alternatives. The condition (4) expectation in Remark 2.7 has its own hypotheses, including absence of persistent preperiodicity. Shamil Asgarli and Dragos Ghioca state this expectation in arXiv:2508.06279v1 (8 August 2025), arXiv:2508.06279v2 (1 April 2026), and the version of record (Mathematische Zeitschrift 313, article 29, online 19 May 2026, DOI 10.1007/s00209-026-04043-2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Finite base fields, degree two, characteristic dividing d, constant families and persistently preperiodic marked sections are included. Each time in the common-hit set is strictly positive even when a start equals the target.",
+      "clause": "polynomial-sections",
+      "conclusion": "The proposed implication concludes that infinitely many parameters in K admit two strictly positive, independently chosen times reaching beta in the same specialized map.",
+      "definitions": "K is the fixed algebraic closure of L. Polynomial coefficients and marked sections in L[z] are evaluated in K via the algebra map. Superscripts denote composition iterates.",
+      "dependencies": "Equation (2.3.1), condition (2), and the definition of the common parameter set appear in §2.3. Section 1.1 supplies the iterate conventions. Lean uses Mathlib polynomial evaluation, algebraic closure, compositional iteration and Set.Infinite.",
+      "hypotheses": "L has prime characteristic p, d is at least two, and the family is monic with vanishing degree-(d−1) coefficient. One fixed section reaches beta in one fixed positive time across K.",
+      "nonvacuity": "Over the algebraic closure of the field with three elements, the quartic x^4+1+lambda*(x^2+x) sends 0 to 1 uniformly in one step and fixes −1 at every parameter. The uniform-hit hypothesis thus holds in a nonconstant normal-form family.",
+      "quantifiers": "Every coefficient polynomial and each of the three marked sections are universally quantified over L[z].",
+      "scope_and_credit": "The target formalizes the sufficiency expectation for condition (2). The numbered Conjecture 2.6 concerns necessary alternatives. The condition (4) expectation in Remark 2.7 has its own hypotheses, including absence of persistent preperiodicity. Shamil Asgarli and Dragos Ghioca state this expectation in arXiv:2508.06279v1 (8 August 2025), arXiv:2508.06279v2 (1 April 2026), and the version of record (Mathematische Zeitschrift 313, article 29, online 19 May 2026, DOI 10.1007/s00209-026-04043-2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Finite base fields, degree two, characteristic dividing d, constant families and persistently preperiodic marked sections are included. Each time in the common-hit set is strictly positive even when a start equals the target.",
+      "clause": "uniform-positive-hit",
+      "conclusion": "The proposed implication concludes that infinitely many parameters in K admit two strictly positive, independently chosen times reaching beta in the same specialized map.",
+      "definitions": "K is the fixed algebraic closure of L. Polynomial coefficients and marked sections in L[z] are evaluated in K via the algebra map. Superscripts denote composition iterates.",
+      "dependencies": "Equation (2.3.1), condition (2), and the definition of the common parameter set appear in §2.3. Section 1.1 supplies the iterate conventions. Lean uses Mathlib polynomial evaluation, algebraic closure, compositional iteration and Set.Infinite.",
+      "hypotheses": "L has prime characteristic p, d is at least two, and the family is monic with vanishing degree-(d−1) coefficient. One fixed section reaches beta in one fixed positive time across K.",
+      "nonvacuity": "Over the algebraic closure of the field with three elements, the quartic x^4+1+lambda*(x^2+x) sends 0 to 1 uniformly in one step and fixes −1 at every parameter. The uniform-hit hypothesis thus holds in a nonconstant normal-form family.",
+      "quantifiers": "The positive time and the choice between the two starts precede the universal parameter quantifier.",
+      "scope_and_credit": "The target formalizes the sufficiency expectation for condition (2). The numbered Conjecture 2.6 concerns necessary alternatives. The condition (4) expectation in Remark 2.7 has its own hypotheses, including absence of persistent preperiodicity. Shamil Asgarli and Dragos Ghioca state this expectation in arXiv:2508.06279v1 (8 August 2025), arXiv:2508.06279v2 (1 April 2026), and the version of record (Mathematische Zeitschrift 313, article 29, online 19 May 2026, DOI 10.1007/s00209-026-04043-2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Finite base fields, degree two, characteristic dividing d, constant families and persistently preperiodic marked sections are included. Each time in the common-hit set is strictly positive even when a start equals the target.",
+      "clause": "common-hit",
+      "conclusion": "The proposed implication concludes that infinitely many parameters in K admit two strictly positive, independently chosen times reaching beta in the same specialized map.",
+      "definitions": "K is the fixed algebraic closure of L. Polynomial coefficients and marked sections in L[z] are evaluated in K via the algebra map. Superscripts denote composition iterates.",
+      "dependencies": "Equation (2.3.1), condition (2), and the definition of the common parameter set appear in §2.3. Section 1.1 supplies the iterate conventions. Lean uses Mathlib polynomial evaluation, algebraic closure, compositional iteration and Set.Infinite.",
+      "hypotheses": "L has prime characteristic p, d is at least two, and the family is monic with vanishing degree-(d−1) coefficient. One fixed section reaches beta in one fixed positive time across K.",
+      "nonvacuity": "Over the algebraic closure of the field with three elements, the quartic x^4+1+lambda*(x^2+x) sends 0 to 1 uniformly in one step and fixes −1 at every parameter. The uniform-hit hypothesis thus holds in a nonconstant normal-form family.",
+      "quantifiers": "The two times are independently chosen positive natural numbers for the shared parameter.",
+      "scope_and_credit": "The target formalizes the sufficiency expectation for condition (2). The numbered Conjecture 2.6 concerns necessary alternatives. The condition (4) expectation in Remark 2.7 has its own hypotheses, including absence of persistent preperiodicity. Shamil Asgarli and Dragos Ghioca state this expectation in arXiv:2508.06279v1 (8 August 2025), arXiv:2508.06279v2 (1 April 2026), and the version of record (Mathematische Zeitschrift 313, article 29, online 19 May 2026, DOI 10.1007/s00209-026-04043-2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Finite base fields, degree two, characteristic dividing d, constant families and persistently preperiodic marked sections are included. Each time in the common-hit set is strictly positive even when a start equals the target.",
+      "clause": "infinitude",
+      "conclusion": "The proposed implication concludes that infinitely many parameters in K admit two strictly positive, independently chosen times reaching beta in the same specialized map.",
+      "definitions": "K is the fixed algebraic closure of L. Polynomial coefficients and marked sections in L[z] are evaluated in K via the algebra map. Superscripts denote composition iterates.",
+      "dependencies": "Equation (2.3.1), condition (2), and the definition of the common parameter set appear in §2.3. Section 1.1 supplies the iterate conventions. Lean uses Mathlib polynomial evaluation, algebraic closure, compositional iteration and Set.Infinite.",
+      "hypotheses": "L has prime characteristic p, d is at least two, and the family is monic with vanishing degree-(d−1) coefficient. One fixed section reaches beta in one fixed positive time across K.",
+      "nonvacuity": "Over the algebraic closure of the field with three elements, the quartic x^4+1+lambda*(x^2+x) sends 0 to 1 uniformly in one step and fixes −1 at every parameter. The uniform-hit hypothesis thus holds in a nonconstant normal-form family.",
+      "quantifiers": "The conclusion asserts infinitude of distinct common-hit parameters, for all data satisfying the uniform-hit hypothesis.",
+      "scope_and_credit": "The target formalizes the sufficiency expectation for condition (2). The numbered Conjecture 2.6 concerns necessary alternatives. The condition (4) expectation in Remark 2.7 has its own hypotheses, including absence of persistent preperiodicity. Shamil Asgarli and Dragos Ghioca state this expectation in arXiv:2508.06279v1 (8 August 2025), arXiv:2508.06279v2 (1 April 2026), and the version of record (Mathematische Zeitschrift 313, article 29, online 19 May 2026, DOI 10.1007/s00209-026-04043-2).",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d534703246b151a0579eff47b744cf131f55888ebbf96e5d5e9b6cccb70f6198",
+  "repository": "lean4human/L4H-20261208-092052-244C-AsgarliGhiocaRemark27UniformOrbitHit",
+  "reviewer_operation": "site-review-yGjdPuW3L3bx_91K_lFifeTR9MxIwar_ISGnCeGlnrE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.7, p. 7, paragraph beginning “Statement (2) does not appear”. Conjecture 2.6, equation (2.3.1) and condition (2) on p. 6 give the family and the uniform-hit hypothesis. Section 1.1 on p. 1 gives the closure notation and positive iterate convention. The reference to condition (2) fixes the index and positive iterate before ranging over parameters. The preceding common-hit definition uses independent positive times in the same fiber. The algebraic-closure overbar and normal form were verified in the versioned originals. The frozen bilingual publication, repository manuscript, and actual Target.lean agree. The target formalizes the sufficiency expectation for condition (2). The numbered Conjecture 2.6 concerns necessary alternatives. The condition (4) expectation in Remark 2.7 has its own hypotheses, including absence of persistent preperiodicity. Shamil Asgarli and Dragos Ghioca state this expectation in arXiv:2508.06279v1 (8 August 2025), arXiv:2508.06279v2 (1 April 2026), and the version of record (Mathematische Zeitschrift 313, article 29, online 19 May 2026, DOI 10.1007/s00209-026-04043-2).",
+  "source_digest": "a3492a209f5431ee23f81c5a5eccbfd4ac14bdee8e30a5c05d73506c5e78795f",
+  "target_id": "proposition"
+}

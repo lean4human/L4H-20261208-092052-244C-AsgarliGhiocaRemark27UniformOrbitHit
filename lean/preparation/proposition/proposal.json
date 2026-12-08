@@ -1,0 +1,106 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $L$ be a field of prime characteristic $p>0$ and let $K=\\overline{L}$ be a fixed algebraic closure.",
+      "id": "field-and-parameters",
+      "lean_fragment": "∀ (L : Type u) [Field L] (p : ℕ) [Fact p.Prime] [CharP L p]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "f_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.",
+      "id": "normal-form",
+      "lean_fragment": "x ^ d + ∑ i : Fin (d - 1), remark27Value (c i) parameter * x ^ (i : ℕ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Fix an integer $d\\ge2$ and polynomials $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$.",
+      "id": "polynomial-sections",
+      "lean_fragment": "∀ (c : Fin (d - 1) → L[X]) (α₁ α₂ β : L[X]),",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\exists\\, j\\in\\{1,2\\},\\ \\exists\\, k\\in\\mathbb Z_{>0},\\ \\forall\\,\\lambda\\in K,",
+      "id": "uniform-positive-hit",
+      "lean_fragment": "(∃ k : ℕ, 0 < k ∧\n      ((∀ parameter, (f parameter)^[k] (a₁ parameter) = b parameter) ∨\n       (∀ parameter, (f parameter)^[k] (a₂ parameter) = b parameter))) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\bigl\\{\\lambda\\in K\\mid \\exists\\,m,n\\in\\mathbb Z_{>0},",
+      "id": "common-hit",
+      "lean_fragment": "∃ m n : ℕ, 0 < m ∧ 0 < n ∧\n        (f parameter)^[m] (a₁ parameter) = b parameter ∧\n        (f parameter)^[n] (a₂ parameter) = b parameter",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Must the following set of common-hit parameters be infinite?",
+      "id": "infinitude",
+      "lean_fragment": "Set.Infinite {parameter : AlgebraicClosure L |",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-b09105675a2bbe7f4ddadf5207c66f048095a1cd",
+  "reading": {
+    "en": {
+      "contribution": "The proposition asks whether condition (2) suffices for infinitely many geometric parameters with positive-time hits from both marked sections in the family (2.3.1).",
+      "credit": "Shamil Asgarli and Dragos Ghioca state this expectation in arXiv:2508.06279v1 (8 August 2025), arXiv:2508.06279v2 (1 April 2026), and the version of record (Mathematische Zeitschrift 313, article 29, online 19 May 2026, DOI 10.1007/s00209-026-04043-2).",
+      "motivation": "Remark 2.7 asks whether a uniform hit from one starting section suffices for infinitely many hits from both sections. Theorem 2.4 proves a one-orbit infinitude theorem for fixed points in the family x^d + lambda.",
+      "statement": "Let $L$ be a field of prime characteristic $p>0$ and let $K=\\overline{L}$ be a fixed algebraic closure. Fix an integer $d\\ge2$ and polynomials $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$. For each $\\lambda\\in K$, define the following family in normal form over $K$.\n\n$$\nf_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.\n$$\n\nSuppose that a single starting section and a single positive iterate give a hit at every parameter.\n\n$$\n\\exists\\, j\\in\\{1,2\\},\\ \\exists\\, k\\in\\mathbb Z_{>0},\\ \\forall\\,\\lambda\\in K,\\quad\nf_\\lambda^{\\circ k}\\bigl(\\alpha_j(\\lambda)\\bigr)=\\beta(\\lambda).\n$$\n\nMust the following set of common-hit parameters be infinite?\n\n$$\nC(\\alpha_1,\\alpha_2;\\beta)=\n\\bigl\\{\\lambda\\in K\\mid \\exists\\,m,n\\in\\mathbb Z_{>0},\nf_\\lambda^{\\circ m}\\bigl(\\alpha_1(\\lambda)\\bigr)\n=f_\\lambda^{\\circ n}\\bigl(\\alpha_2(\\lambda)\\bigr)=\\beta(\\lambda)\\bigr\\}.\n$$",
+      "title": "Asgarli–Ghioca Remark 2.7 on a Uniform Orbit Hit and Common Parameters"
+    },
+    "zh": {
+      "contribution": "题目以猜想 2.6 的条件 (2) 为前提，询问式 (2.3.1) 的正规形族在代数闭包中是否有无穷多个参数，使两起点截面各以正时间命中同一目标。",
+      "credit": "Shamil Asgarli 与 Dragos Ghioca 在 2025 年 8 月 8 日的预印本 v1 提出此预期，2026 年 4 月 1 日的 v2 和 2026 年 5 月 19 日在线发表的期刊版均保留此预期。",
+      "motivation": "备注 2.7 由一条起点截面统一命中目标的情形，提出两条截面的公共命中参数是否必然无限。定理 2.4 已证明单项式平移族中固定起点与目标的单轨道无穷性。",
+      "statement": "设 $L$ 是素特征 $p>0$ 的域，$K=\\overline{L}$ 是其固定的代数闭包。取整数 $d\\ge2$ 和多项式 $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$。对每个 $\\lambda\\in K$，在 $K$ 上定义如下正规形多项式族。\n\n$$\nf_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.\n$$\n\n假设存在一条固定的起点截面和一个固定的正迭代次数，使得每个参数处都命中目标。\n\n$$\n\\exists\\, j\\in\\{1,2\\},\\ \\exists\\, k\\in\\mathbb Z_{>0},\\ \\forall\\,\\lambda\\in K,\\quad\nf_\\lambda^{\\circ k}\\bigl(\\alpha_j(\\lambda)\\bigr)=\\beta(\\lambda).\n$$\n\n下列公共命中参数的集合一定是无限集吗？\n\n$$\nC(\\alpha_1,\\alpha_2;\\beta)=\n\\bigl\\{\\lambda\\in K\\mid \\exists\\,m,n\\in\\mathbb Z_{>0},\nf_\\lambda^{\\circ m}\\bigl(\\alpha_1(\\lambda)\\bigr)\n=f_\\lambda^{\\circ n}\\bigl(\\alpha_2(\\lambda)\\bigr)=\\beta(\\lambda)\\bigr\\}.\n$$",
+      "title": "Asgarli–Ghioca 备注 2.7 的统一时间命中与公共参数"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-092052-244C-AsgarliGhiocaRemark27UniformOrbitHit",
+  "review_scope": {
+    "boundary_cases": "Finite base fields, degree two, characteristic dividing d, constant families and persistently preperiodic marked sections are included. Each time in the common-hit set is strictly positive even when a start equals the target.",
+    "correspondence": {
+      "conclusion": "The proposed implication concludes that infinitely many parameters in K admit two strictly positive, independently chosen times reaching beta in the same specialized map.",
+      "correspondence": "The two universal alternatives encode the fixed index in condition (2). The conclusion applies Set.Infinite to the common-hit predicate on geometric parameters.",
+      "definitions": "K is the fixed algebraic closure of L. Polynomial coefficients and marked sections in L[z] are evaluated in K via the algebra map. Superscripts denote composition iterates.",
+      "hypotheses": "L has prime characteristic p, d is at least two, and the family is monic with vanishing degree-(d−1) coefficient. One fixed section reaches beta in one fixed positive time across K.",
+      "reviewer": "site-review-yGjdPuW3L3bx_91K_lFifeTR9MxIwar_ISGnCeGlnrE",
+      "scope": "The target formalizes the sufficiency expectation for condition (2). The numbered Conjecture 2.6 concerns necessary alternatives. The condition (4) expectation in Remark 2.7 has its own hypotheses, including absence of persistent preperiodicity.",
+      "source_statement": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.7, p. 7, paragraph beginning “Statement (2) does not appear”. Conjecture 2.6, equation (2.3.1) and condition (2) on p. 6 give the family and the uniform-hit hypothesis. Section 1.1 on p. 1 gives the closure notation and positive iterate convention."
+    },
+    "dependencies": "Equation (2.3.1), condition (2), and the definition of the common parameter set appear in §2.3. Section 1.1 supplies the iterate conventions. Lean uses Mathlib polynomial evaluation, algebraic closure, compositional iteration and Set.Infinite.",
+    "domains": "All specializations and orbits are in AlgebraicClosure L. The degree and iterate times are natural numbers subject to their explicit lower bounds.",
+    "nonvacuity": "Over the algebraic closure of the field with three elements, the quartic x^4+1+lambda*(x^2+x) sends 0 to 1 uniformly in one step and fixes −1 at every parameter. The uniform-hit hypothesis thus holds in a nonconstant normal-form family.",
+    "preparer": "site-publication-b09105675a2bbe7f4ddadf5207c66f048095a1cd",
+    "reviewer": "site-review-yGjdPuW3L3bx_91K_lFifeTR9MxIwar_ISGnCeGlnrE",
+    "source_sha256": "a3492a209f5431ee23f81c5a5eccbfd4ac14bdee8e30a5c05d73506c5e78795f",
+    "target_digest": "6a521a2f7efa16520b557623480f1fc939c11d1253b49859dae39955d98a4500"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Shamil Asgarli",
+      "Dragos Ghioca"
+    ],
+    "locator": "arXiv:2508.06279v2, §2.3, Remark 2.7, p. 7, paragraph discussing condition (2) of Conjecture 2.6. Condition (2) and equation (2.3.1) are on p. 6.",
+    "path": "README.md",
+    "prior_credit": "Asgarli and Ghioca give this expectation in Remark 2.7 of their 2025 preprint and retain it in the 2026 revision and version of record. Their Theorem 2.4 gives infinitely many hits for one fixed starting point and one fixed target in the family x^d + λ.",
+    "revision": "b09105675a2bbe7f4ddadf5207c66f048095a1cd",
+    "sha256": "a3492a209f5431ee23f81c5a5eccbfd4ac14bdee8e30a5c05d73506c5e78795f"
+  },
+  "source_digest": "a3492a209f5431ee23f81c5a5eccbfd4ac14bdee8e30a5c05d73506c5e78795f",
+  "sources": {
+    "README.md": {
+      "sha256": "a3492a209f5431ee23f81c5a5eccbfd4ac14bdee8e30a5c05d73506c5e78795f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Polynomial\n\nuniverse u\n\n/-- Specialize a polynomial in the parameter at a point of the algebraic closure. -/\nnoncomputable def remark27Value {L : Type u} [Field L]\n    (a : L[X]) (parameter : AlgebraicClosure L) : AlgebraicClosure L :=\n  a.eval₂ (algebraMap L (AlgebraicClosure L)) parameter\n\n/-- The monic family in equation (2.3.1), with its degree-`d - 1` term absent. -/\nnoncomputable def remark27Family {L : Type u} [Field L] (d : ℕ)\n    (c : Fin (d - 1) → L[X]) (parameter x : AlgebraicClosure L) : AlgebraicClosure L :=\n  x ^ d + ∑ i : Fin (d - 1), remark27Value (c i) parameter * x ^ (i : ℕ)\n\n/-- The sufficiency expectation for condition (2), discussed in Remark 2.7. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (L : Type u) [Field L] (p : ℕ) [Fact p.Prime] [CharP L p]\n    (d : ℕ), 2 ≤ d → ∀ (c : Fin (d - 1) → L[X]) (α₁ α₂ β : L[X]),\n    let f := remark27Family d c\n    let a₁ := remark27Value α₁\n    let a₂ := remark27Value α₂\n    let b := remark27Value β\n    (∃ k : ℕ, 0 < k ∧\n      ((∀ parameter, (f parameter)^[k] (a₁ parameter) = b parameter) ∨\n       (∀ parameter, (f parameter)^[k] (a₂ parameter) = b parameter))) →\n    Set.Infinite {parameter : AlgebraicClosure L |\n      ∃ m n : ℕ, 0 < m ∧ 0 < n ∧\n        (f parameter)^[m] (a₁ parameter) = b parameter ∧\n        (f parameter)^[n] (a₂ parameter) = b parameter}\n",
+    "state": "preparing",
+    "target_digest": "6a521a2f7efa16520b557623480f1fc939c11d1253b49859dae39955d98a4500"
+  },
+  "target_id": "proposition"
+}
