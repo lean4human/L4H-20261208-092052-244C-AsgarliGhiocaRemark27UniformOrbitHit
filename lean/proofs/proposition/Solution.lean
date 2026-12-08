@@ -32,10 +32,10 @@ private theorem witnessNegOneNeOne {L : Type u} [Field L] [CharP L 3] :
   have hone : (1 : AlgebraicClosure L) = 0 := by linear_combination hthree + h
   exact one_ne_zero hone
 
-theorem wishpool_disproof : ¬ wishpool_target_prop.{u} := by
+theorem wishpool_disproof : ¬ wishpool_target_prop := by
   intro h
   let _ : Fact (Nat.Prime 3) := ⟨by decide⟩
-  let L := ULift.{u} (ZMod 3)
+  let L := ULift (ZMod 3)
   have hinfinite := @h L inferInstance 3 inferInstance inferInstance 4 (by decide)
     witnessCoefficients (C 0) (C (-1)) (C 1)
   have hpersistent : ∃ k : ℕ, 0 < k ∧
