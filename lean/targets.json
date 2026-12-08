@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-092052-244C-AsgarliGhiocaRemark27UniformOrbitHit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $L$ be a field of prime characteristic $p>0$ and let $K=\\overline{L}$ be a fixed algebraic closure. Fix an integer $d\\ge2$ and polynomials $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$. For each $\\lambda\\in K$, define the following family in normal form over $K$.\n\n$$\nf_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.\n$$\n\nSuppose that a single starting section and a single positive iterate give a hit at every parameter.\n\n$$\n\\exists\\, j\\in\\{1,2\\},\\ \\exists\\, k\\in\\mathbb Z_{>0},\\ \\forall\\,\\lambda\\in K,\\quad\nf_\\lambda^{\\circ k}\\bigl(\\alpha_j(\\lambda)\\bigr)=\\beta(\\lambda).\n$$\n\nMust the following set of common-hit parameters be infinite?\n\n$$\nC(\\alpha_1,\\alpha_2;\\beta)=\n\\bigl\\{\\lambda\\in K\\mid \\exists\\,m,n\\in\\mathbb Z_{>0},\nf_\\lambda^{\\circ m}\\bigl(\\alpha_1(\\lambda)\\bigr)\n=f_\\lambda^{\\circ n}\\bigl(\\alpha_2(\\lambda)\\bigr)=\\beta(\\lambda)\\bigr\\}.\n$$",
+          "title": "Asgarli–Ghioca Remark 2.7 on a Uniform Orbit Hit and Common Parameters",
+          "value": "Under a uniform hit from one starting section, the common-hit set equals the set of parameters where the other starting section reaches the target. The question tests the extension of the one-orbit theorem to this setting."
+        },
+        "zh": {
+          "statement": "设 $L$ 是素特征 $p>0$ 的域，$K=\\overline{L}$ 是其固定的代数闭包。取整数 $d\\ge2$ 和多项式 $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$。对每个 $\\lambda\\in K$，在 $K$ 上定义如下正规形多项式族。\n\n$$\nf_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.\n$$\n\n假设存在一条固定的起点截面和一个固定的正迭代次数，使得每个参数处都命中目标。\n\n$$\n\\exists\\, j\\in\\{1,2\\},\\ \\exists\\, k\\in\\mathbb Z_{>0},\\ \\forall\\,\\lambda\\in K,\\quad\nf_\\lambda^{\\circ k}\\bigl(\\alpha_j(\\lambda)\\bigr)=\\beta(\\lambda).\n$$\n\n下列公共命中参数的集合一定是无限集吗？\n\n$$\nC(\\alpha_1,\\alpha_2;\\beta)=\n\\bigl\\{\\lambda\\in K\\mid \\exists\\,m,n\\in\\mathbb Z_{>0},\nf_\\lambda^{\\circ m}\\bigl(\\alpha_1(\\lambda)\\bigr)\n=f_\\lambda^{\\circ n}\\bigl(\\alpha_2(\\lambda)\\bigr)=\\beta(\\lambda)\\bigr\\}.\n$$",
+          "title": "Asgarli–Ghioca 备注 2.7 的统一时间命中与公共参数",
+          "value": "一条起点截面以统一时间命中时，公共命中参数集等于另一条起点截面可以到达目标的参数集。这个问题检验单轨道定理在这一情形能否推广。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Shamil Asgarli",
+          "Dragos Ghioca"
+        ],
+        "locator": "arXiv:2508.06279v2, §2.3, Remark 2.7, p. 7, paragraph discussing condition (2) of Conjecture 2.6. Condition (2) and equation (2.3.1) are on p. 6.",
+        "path": "README.md",
+        "prior_credit": "Asgarli and Ghioca give this expectation in Remark 2.7 of their 2025 preprint and retain it in the 2026 revision and version of record. Their Theorem 2.4 gives infinitely many hits for one fixed starting point and one fixed target in the family x^d + λ.",
+        "revision": "b09105675a2bbe7f4ddadf5207c66f048095a1cd",
+        "sha256": "a3492a209f5431ee23f81c5a5eccbfd4ac14bdee8e30a5c05d73506c5e78795f"
+      },
+      "state": "preparing",
+      "target_digest": "6a521a2f7efa16520b557623480f1fc939c11d1253b49859dae39955d98a4500"
+    }
+  }
 }
